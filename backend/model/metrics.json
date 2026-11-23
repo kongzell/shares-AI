@@ -1,9 +1,9 @@
 {
-  "trained_at": "2026-11-15",
+  "trained_at": "2026-11-23",
   "data_start": "2022-01-01",
-  "data_end": "2026-11-16",
+  "data_end": "2026-11-24",
   "split_mode": "by-time",
-  "split_cutoff": "2025-12-03",
+  "split_cutoff": "2025-12-09",
   "symbols": [
     "AAPL",
     "MSFT",
@@ -40,20 +40,20 @@
   "seed": 42,
   "metrics": {
     "lstm": {
-      "mae_percent": 1.6769765969146417,
-      "direction_accuracy": 46.8421789665313
+      "mae_percent": 1.6822468894990612,
+      "direction_accuracy": 46.75487465181058
     },
     "gru": {
-      "mae_percent": 1.6837074245830803,
-      "direction_accuracy": 46.674135275171544
+      "mae_percent": 1.6824887594461113,
+      "direction_accuracy": 47.1866295264624
     },
     "tcn": {
-      "mae_percent": 1.7238430390481205,
-      "direction_accuracy": 46.77216076179806
+      "mae_percent": 1.7115920639325901,
+      "direction_accuracy": 47.22841225626741
     },
     "xgboost": {
-      "mae_percent": 1.6821920700853394,
-      "direction_accuracy": 52.7937263688559
+      "mae_percent": 1.6976412509533905,
+      "direction_accuracy": 52.71587743732591
     }
   }
 }
